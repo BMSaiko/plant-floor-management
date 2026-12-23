@@ -173,4 +173,9 @@ public class ProductionNode {
         this.children.add(child);
         child.setParent(this);
     }
+
+    @Override
+    public String toString() {
+        return "ProductionNode{id='" + id + "', name='" + name + "', type=" + type + ", quantity=" + quantity + "}";
+    }
 }

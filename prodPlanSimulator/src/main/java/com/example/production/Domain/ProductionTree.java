@@ -104,7 +104,9 @@ public class ProductionTree {
             }
         }
     }
+
+    @Override
+    public String toString() {
+        return "ProductionTree{root=" + root + ", nodesMap=" + nodeMap.keySet() + "}";
+    }
 }
-
-
-

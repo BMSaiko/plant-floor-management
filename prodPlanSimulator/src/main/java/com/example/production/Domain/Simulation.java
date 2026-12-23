@@ -371,6 +371,7 @@ public class Simulation {
             for (Workstation nextWorkstation : workstationsForNextOperation) {
                 int nextAvailableTime = workstationNextAvailableTime.get(nextWorkstation.getWorkstationId());
                 if (nextAvailableTime <= currentTime.get()) {
+                    operationQueues.get(nextOperation).remove(article);
                     eventQueue.add(new Event(currentTime.get(), nextWorkstation, article, nextOperation, true));
                     logger.debug("Start event scheduled for article {} on operation '{}' at workstation {}.",
                             article.getArticleId(), nextOperation, nextWorkstation.getWorkstationId());
