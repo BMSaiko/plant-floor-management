@@ -1,12 +1,12 @@
 # Setup — Gestão do Plant Floor
 
-> Documentação adicionada em 2026 (portfolio). Os comandos **não foram testados** (esta máquina não tem JDK, Maven, GCC, Oracle nem ferramentas Arduino). Tudo vem do `pom.xml`, dos Makefiles, do `run.bat` e dos READMEs da equipa. Versão inglesa: [SETUP.md](SETUP.md).
+> Documentação adicionada em 2026 (portfolio). O `mvn test` foi corrido com JDK 23 em dezembro de 2026 (38 testes passam). Os restantes comandos **não foram testados**; vêm do `pom.xml`, dos Makefiles, do `run.bat` e dos READMEs da equipa. Versão inglesa: [SETUP.md](SETUP.md).
 
 ## 1. `prodPlanSimulator` (Java)
 
 | Item | Valor |
 |---|---|
-| JDK / Maven | 17 / 3.x |
+| JDK / Maven | 22 ou superior (o plugin do compilador pede 22) / 3.x |
 | Classe principal | `org.example.Main` (plugin exec) |
 | Bibliotecas | ojdbc8 19.3, JUnit 5.10, Mockito 5.3, SLF4J, Log4j 2 |
 

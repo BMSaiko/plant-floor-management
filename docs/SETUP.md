@@ -1,12 +1,12 @@
 # Setup — Plant Floor Management
 
-> Documentation added in 2026 (portfolio). Commands were **not tested** (this machine has no JDK, Maven, GCC, Oracle or Arduino tooling). Everything is read from `pom.xml`, the Makefiles, `run.bat` and the team's READMEs. Portuguese version: [SETUP.pt.md](SETUP.pt.md).
+> Documentation added in 2026 (portfolio). `mvn test` was run on JDK 23 in December 2026 (38 tests pass). All other commands are **not tested**; they are read from `pom.xml`, the Makefiles, `run.bat` and the team's READMEs. Portuguese version: [SETUP.pt.md](SETUP.pt.md).
 
 ## 1. `prodPlanSimulator` (Java)
 
 | Item | Value |
 |---|---|
-| JDK / Maven | 17 / 3.x |
+| JDK / Maven | 22 or later (the compiler plugin targets 22) / 3.x |
 | Main class | `org.example.Main` (exec plugin) |
 | Libraries | ojdbc8 19.3, JUnit 5.10, Mockito 5.3, SLF4J, Log4j 2 |
 

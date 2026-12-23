@@ -47,5 +47,5 @@ Java: `cd prodPlanSimulator && mvn test`. Oracle scripts need a local Oracle XE;
 ## Documentation
 
 - [Index and traceability](docs/INDEX.md) — subsystems, US family → documents → code, tests, findings
-- [Setup](docs/SETUP.md) — per subsystem (not tested)
+- [Setup](docs/SETUP.md) — per subsystem (Java tests run; the rest not tested)
 - [Documentation by course unit](documentation/)

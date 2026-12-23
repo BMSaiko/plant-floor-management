@@ -47,5 +47,5 @@ Java: `cd prodPlanSimulator && mvn test`. Os scripts Oracle precisam de um Oracl
 ## Documentação
 
 - [Índice e rastreabilidade](docs/INDEX.pt.md) — subsistemas, família de US → documentos → código, testes, achados
-- [Setup](docs/SETUP.pt.md) — por subsistema (não testado)
+- [Setup](docs/SETUP.pt.md) — por subsistema (testes Java corridos; o resto não testado)
 - [Documentação por unidade curricular](documentation/)

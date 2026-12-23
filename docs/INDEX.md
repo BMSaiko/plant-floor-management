@@ -10,7 +10,7 @@ Other members appear in the team's own READMEs; this index names only the author
 |---|---|---|---|---|
 | Database (Oracle) | BDDAD | [`plantFloorManager/`](../plantFloorManager/) (Sprint 2–3 scripts) | [`documentation/BDDAD/`](../documentation/BDDAD/) (Sprint 1–3) | SQL, PL/SQL, Python |
 | Machine supervisor (C/Assembly/Arduino) | ARQCP, FSIAP | [`machineSupervisor/`](../machineSupervisor/) | [`documentation/ARQCP/`](../documentation/ARQCP/), [`documentation/FSIAP/`](../documentation/FSIAP/) | C, x86-64 Assembly, Arduino C++, Python |
-| Production-plan simulator | ESINF | [`prodPlanSimulator/`](../prodPlanSimulator/) | [`documentation/ESINF/`](../documentation/ESINF/) | Java 17 (Maven) |
+| Production-plan simulator | ESINF | [`prodPlanSimulator/`](../prodPlanSimulator/) | [`documentation/ESINF/`](../documentation/ESINF/) | Java 22 (Maven) |
 | Project management | LPRA3 (LAPR3) | — (`projectManager/` is an empty placeholder) | [`documentation/LPRA3/`](../documentation/LPRA3/) | Markdown, PPTX, XLSX |
 
 ## 2. Traceability: user-story family → documents → code
